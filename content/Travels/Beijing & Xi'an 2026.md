@@ -1,7 +1,8 @@
 ---
 publish: true
+title: Beijing & Xi'an 2026
 created: 2026-12-20T03:39:55.435Z
-modified: 2026-12-20T03:40:38.295Z
+modified: 2026-12-20T03:52:04.256Z
 ---
 
 ## Day 1: Arrival & Beijing Wildlife Park
