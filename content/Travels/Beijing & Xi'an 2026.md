@@ -2,14 +2,14 @@
 publish: true
 title: Beijing & Xi'an 2026
 created: 2026-12-20T03:39:55.435Z
-modified: 2026-12-20T03:52:04.256Z
+modified: 2026-12-20T04:15:19.867Z
 ---
 
 ## Day 1: Arrival & Beijing Wildlife Park
 
 - Touched down at Beijing Daxing Airport after one of the most uncomfortable flights ever experienced. The seats had no cushioning and we could not recline the seats as we were located at the emergency exits. 
 - Had McDonald's for breakfast at the airport
-- Walked around Beijing Wildlife Park until early afternoon. Many cute animals around, though some could only stay indoors during the winter. I did not think that capybaras were so big! This place should be much nicer during the other seasons. Lunch was a bowl of disappointing beef noodles but we move. 
+- Walked around Beijing Wildlife Park until early afternoon. Many cute animals around, though some could only stay indoors during the winter. I did not think that capybaras were so big! This place should be much nicer during the other seasons. Lunch was a bowl of disappointing beef noodles but we move. ![[MVIMG_20261205_134720.jpg|370]]
 - Walked around Shichahai in the evening before having lamb skewers for dinner. The lamb was incredibly fresh and well-seasoned. I could detect very little gameyness in it. Even my friend, a mutton hater, didn't mind it.
 - Our hotel was decent but sub-optimally located. Note to self: Find hotels close to metro stations in the city centre in the future. This should be close to #1 priority. And having enough toilets, of course.
 
