@@ -1,10 +1,10 @@
 ---
 publish: true
-title: Welcome to My Site
-created: 2026-12-20T03:29:26.000Z
-modified: 2026-12-20T03:52:37.781Z
+title: My Antidote to Scrolling
+created: 2026-12-22
+modified: 2026-12-22T13:42:24.588Z
 ---
 
+Instead of scrolling on social media, I thought it would be better to use my screen time to learn and write. Here, I plan to write down my thoughts, experiences and notes of things which I have learnt. I hope you enjoy taking a look around this site and learning more about me!
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+-Shaun

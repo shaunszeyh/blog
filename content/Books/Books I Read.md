@@ -1,8 +1,8 @@
 ---
 publish: true
 title: Books I Read
-created: "[[21/12/26]]"
-modified: 2026-12-21T14:15:12.039Z
+created: 2026-12-21
+modified: 2026-12-22T13:42:33.824Z
 ---
 
 ## 2026

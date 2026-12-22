@@ -1,8 +1,8 @@
 ---
 publish: true
 title: Beijing & Xi'an 2026
-created: "[[2026-12-20]]"
-modified: 2026-12-21T13:37:30.100Z
+created: 2026-12-20
+modified: 2026-12-22T13:42:46.070Z
 ---
 
 
