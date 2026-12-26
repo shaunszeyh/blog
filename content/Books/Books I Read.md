@@ -2,12 +2,12 @@
 publish: true
 title: Books I Read
 created: 2026-12-21
-modified: 2026-12-22T13:42:33.824Z
+modified: 2026-12-23T14:16:51.742Z
 ---
 
 ## 2026
 
-- Of Mice and Men - John Steinbeck
+- Of Mice and Men - John Steinbeck 
 - The Wall - Jean-Paul Sartre
 - The Three Musketeers - Alexandre Dumas
 - Candide - Voltaire
